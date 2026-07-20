@@ -1,0 +1,149 @@
+.about-section{
+    background: #fdf2eb;
+    padding: 90px 0;
+}
+
+.container{
+    width: 90%;
+    max-width: 1280px;
+    margin: auto;
+}
+
+.about-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.about-title h2{
+    font-size: 48px;
+    color: #222;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.sub-heading{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.sub-heading p{
+    font-size: 18px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.line{
+    width: 250px;
+    height: 2px;
+    background: #d9c2b5;
+}
+
+.about-btn{
+    text-decoration: none;
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #df4127, #ff6d42);
+    font-size: 15px;
+    transition: .3s;
+}
+
+.about-btn:hover{
+    transform: translateY(-3px);
+}
+
+.about-content{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 35px;
+}
+
+/* LEFT */
+
+.about-left{
+    position: relative;
+}
+
+.about-left img{
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.about-overlay{
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    width: 260px;
+    background: rgba(0, 0, 0, .45);
+    color: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* RIGHT */
+
+.about-right{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.map-box img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.details{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.detail-item span{
+    color: #e05c45;
+    font-size: 13px;
+}
+
+.detail-item h4{
+    margin-top: 4px;
+    font-size: 22px;
+    color: #222;
+    font-weight: 600;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+    
+    .about-content{
+        grid-template-columns: 1fr;
+    }
+
+    .about-top{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    .about-overlay{
+        position: static;
+        margin-top: 20px;
+        width: 100%;
+        background: #222;
+    }
+
+    .line{
+        display: none;
+    }
+
+    .about-title h2{
+        font-size: 36px;
+    }
+
+}
